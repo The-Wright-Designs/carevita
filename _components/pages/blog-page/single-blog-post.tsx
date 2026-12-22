@@ -36,7 +36,7 @@ const SingleBlogPost = ({ cssClasses, data }: Props) => {
             height={1000}
             className="object-contain object-top w-full h-full"
             priority
-            sizes="(max-width: 900px) 90vw, 80vw"
+            sizes="(max-width: 600px) 65vw, (max-width: 900px) 90vw, 50vw"
           />
         )}
         {galleryList && !image1 && (
@@ -80,7 +80,7 @@ const SingleBlogPost = ({ cssClasses, data }: Props) => {
               height={600}
               className="object-cover w-full h-full"
               priority
-              sizes="(max-width: 900px) 90vw, 80vw"
+              sizes="(max-width: 600px) 65vw, (max-width: 900px) 90vw, 50vw"
             />
           )}
           {galleryList && !image1 && (

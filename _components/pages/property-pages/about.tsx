@@ -48,7 +48,7 @@ const About = ({
             width={800}
             height={800}
             className="object-cover aspect-video"
-            sizes="(max-width: 900px) 100vw, 50vw"
+            sizes="(max-width: 600px) 65vw, 50vw"
           />
         </div>
       </div>
@@ -67,7 +67,7 @@ const About = ({
           width={800}
           height={800}
           className="object-cover aspect-video h-full w-full tablet:aspect-auto"
-          sizes="(max-width: 900px) 100vw, 75vw"
+          sizes="(max-width: 600px) 65vw, 50vw"
         />
       </div>
     </div>

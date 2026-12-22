@@ -55,8 +55,7 @@ const HomeItem = ({
             width={1000}
             height={750}
             className="object-cover aspect-video ease-in-out delay-75 duration-500 desktop:hover:scale-[102%]"
-            priority
-            sizes="(max-width: 425px) 90vw, (max-width: 900px) 80vw, 40vw"
+            sizes="(max-width: 600px) 65vw, (max-width: 900px) 50vw, 40vw"
           />
         </Link>
         <p>{parse(description)}</p>

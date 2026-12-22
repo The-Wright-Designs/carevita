@@ -41,7 +41,7 @@ const About = ({
           width={900}
           height={450}
           className="object-cover aspect-video w-full h-full desktop:aspect-[5/3]"
-          sizes="(max-width: 900px) 90vw, 50vw"
+          sizes="(max-width: 600px) 65vw, (max-width: 800px) 90vw, 50vw"
         />
         <Image
           src={image2}
@@ -49,7 +49,7 @@ const About = ({
           width={900}
           height={450}
           className="object-cover aspect-video w-full h-full desktop:aspect-[4/3]"
-          sizes="(max-width: 900px) 90vw, 50vw"
+          sizes="(max-width: 600px) 65vw, (max-width: 800px) 90vw, 50vw"
         />
       </div>
     </main>

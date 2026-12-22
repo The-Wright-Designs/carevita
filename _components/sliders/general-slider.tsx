@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay, EffectFade, Pagination } from "swiper/modules";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useSliderImages } from "@/_hooks/use-slider-images";
 
 import "swiper/css";
 import "swiper/css/effect-fade";
@@ -25,9 +26,13 @@ const GeneralSlider = ({
   blogSize = false,
 }: Props) => {
   const isHero = variant === "hero";
+  const { shouldLoad, requestPrevious, swiperEvents } = useSliderImages(
+    imageList.length,
+  );
 
   return (
     <Swiper
+      {...swiperEvents}
       speed={1000}
       autoplay={{
         delay: isHero ? 6000 : 5000,
@@ -59,19 +64,27 @@ const GeneralSlider = ({
             "desktop:aspect-square": blogSize,
           })}
         >
-          <Image
-            src={url}
-            alt={`${homeName} - Image ${index + 1}`}
-            width={1400}
-            height={1000}
-            className="object-cover h-full w-full"
-            priority={index < 2}
-            sizes="100vw"
-          />
+          {shouldLoad(index) && (
+            <Image
+              src={url}
+              alt={`${homeName} - Image ${index + 1}`}
+              width={1400}
+              height={1000}
+              className="object-cover h-full w-full"
+              priority={isHero && index === 0}
+              sizes={
+                blogSize
+                  ? "50vw"
+                  : "(max-width: 600px) 65vw, (max-width: 1280px) 100vw, 1280px"
+              }
+            />
+          )}
         </SwiperSlide>
       ))}
       <div className="hidden desktop:block">
         <button
+          onPointerEnter={requestPrevious}
+          onFocus={requestPrevious}
           className="swiper-prev bg-white/80 rounded-full p-1 absolute left-4 top-1/2 -translate-y-1/2 z-50 desktop:hover:scale-[102%] desktop:hover:cursor-pointer ease-in-out duration-300"
           aria-label="Previous image"
         >

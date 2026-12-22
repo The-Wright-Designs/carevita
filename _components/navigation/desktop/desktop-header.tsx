@@ -96,7 +96,8 @@ const DesktopHeader = ({
       <div className="flex w-full justify-between items-end max-w-[1280px] mx-auto px-5">
         <Link prefetch={false} href="/" className="p-2 -m-2">
           <Image
-            src="/assets/media/carevita-logo.png"
+            src="/assets/media/carevita-logo-small.webp"
+            unoptimized
             alt="CareVita logo"
             width={80}
             height={120}
@@ -105,7 +106,6 @@ const DesktopHeader = ({
               "w-14": scrollPosition > 0,
             })}
             priority
-            sizes="(max-width: 900px) 65px, (max-width: 1400px) 65px, 65px"
           />
         </Link>
         <nav>

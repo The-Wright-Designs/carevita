@@ -48,6 +48,7 @@ const Footer = ({ cssClasses, isLoggedIn }: Props) => {
                 >
                   <Image
                     src={generalData.social.facebook.image}
+                    unoptimized
                     alt="Facebook logo"
                     width={35}
                     height={35}
@@ -66,6 +67,7 @@ const Footer = ({ cssClasses, isLoggedIn }: Props) => {
             >
               <Image
                 src={generalData.social.facebook.image}
+                unoptimized
                 alt="Facebook logo"
                 width={45}
                 height={45}
@@ -73,12 +75,12 @@ const Footer = ({ cssClasses, isLoggedIn }: Props) => {
               />
             </Link>
             <Image
-              src="/assets/media/carevita-logo.png"
+              src="/assets/media/carevita-logo-small.webp"
+              unoptimized
               alt="CareVita logo"
               width={120}
               height={100}
               className="w-[120px] h-auto"
-              sizes="(max-width: 425px) 30vw, 10vw"
             />
             <p className="text-[16px] flex flex-col items-center tablet:items-end tablet:text-right tablet:mt-2 tablet:text-[15px]">
               Designed & developed by:

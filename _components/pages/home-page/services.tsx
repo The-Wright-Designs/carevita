@@ -36,7 +36,7 @@ const Services = ({ cssClasses, services }: Props) => {
               width={900}
               height={700}
               className="object-cover w-full h-full aspect-video mt-5 tablet:mt-0 tablet:row-start-1 tablet:col-start-1 tablet:row-span-2"
-              sizes="(max-width: 425px) 110vw, (max-width: 900px) 75vw, 35vw"
+              sizes="(max-width: 600px) 65vw, (max-width: 900px) 50vw, 35vw"
             />
           </div>
         ))}

@@ -73,7 +73,8 @@ const MobileHeader = ({
       >
         <Link prefetch={false} href="/" className="p-4 -m-4">
           <Image
-            src="/assets/media/carevita-logo.png"
+            src="/assets/media/carevita-logo-small.webp"
+            unoptimized
             alt="CareVita logo"
             width={80}
             height={120}
@@ -85,7 +86,6 @@ const MobileHeader = ({
               },
             )}
             priority
-            sizes="(max-width: 425px) 30vw, 10vw"
           />
         </Link>
         <button className="p-2 -m-2" onClick={() => setToggleMenu(true)}>

@@ -73,6 +73,7 @@ const Hero = ({
             alt="Hero overlay logo"
             width={230}
             height={230}
+            sizes="200px"
             className="w-[150px] h-auto phone:w-[230px] animate-pulse-scale"
           />
         </div>

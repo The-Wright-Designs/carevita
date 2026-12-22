@@ -62,7 +62,7 @@ const BusinessPortfolio = () => {
                       index === 1 &&
                         "aspect-[3/5] phone:aspect-[4/5] tablet:aspect-square",
                     )}
-                    sizes="(max-width: 900px) 90vw, 50vw"
+                    sizes="(max-width: 600px) 65vw, 50vw"
                   />
                 </li>
               ))}
@@ -146,7 +146,7 @@ const BusinessPortfolio = () => {
                       src={image}
                       alt={title}
                       className="w-full aspect-video object-cover tablet:aspect-square desktop:hidden"
-                      sizes="(max-width: 900px) 90vw, 50vw"
+                      sizes="(max-width: 600px) 65vw, 50vw"
                     />
                   ) : null}
                 </li>
