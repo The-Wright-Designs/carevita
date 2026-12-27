@@ -49,7 +49,7 @@ const BlogPost = ({ cssClasses, data }: Props) => {
                     width={800}
                     height={600}
                     className="object-cover w-full h-full ease-in-out delay-75 duration-500 desktop:hover:scale-[102%]"
-                    sizes="(max-width: 600px) 65vw, (max-width: 900px) 50vw, 33vw"
+                    sizes="(max-width: 600px) 65vw, (max-width: 900px) 90vw, 33vw"
                   />
                 ) : (
                   <Image
